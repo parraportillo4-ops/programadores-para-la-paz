@@ -1,0 +1,11 @@
+¿Qué relación encuentras entre el uso responsable de la información en internet, la participación ciudadana y la organización del trabajo técnico con herramientas como Git?
+En los tres casos, se trata de una opción constructiva que requiere
+compromiso con la verdad, trazabilidad de las decisiones y apertura a las
+corrección, la participación ciudadana se fortalece cuando la información
+es fiable, y el trabajo técnico con Git ejemplifica cómo gestionar esa
+fiabilidad: cada cambio queda documentado, cada autor es responsable y
+cualquier error puede rastrearse y enmendarse. Así, la tecnología no es
+neutral: replica un modelo ético de transparencia que, aplicado a la
+esfera pública, convierte al ciudadano en un agente activo y no en un
+consumidor pasivo. Al final, los tres son antídotos contra la opacidad y
+ la improvisación, construyendo confianza desde lo micro hasta lo macro. 
